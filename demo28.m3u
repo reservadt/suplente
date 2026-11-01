@@ -1,4 +1,11 @@
 #EXTM3U url-tvg="http://guillep84.ddns.net/gate/getEpg.php?fermin=nimref" refresh="4" billed-msg="ACTUALIZADO EL SISTEMA A LAS: 02:31:42 28-06-2026" 
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
+#EXTINF:-1 tvg-logo="" group-title="LOCALES" type="live", TELECANAL JUJUY
+https://stream.mzamultimedio.com.ar/hls/telecanaljujuy.m3u8?hls
+
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
@@ -76,7 +83,8 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/120/CH_LOGO/160/160/0/0/26428256071569.png" group-title="NACIONALES",TV PUBLICA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 https://g1.vxral-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/c7_vivo01_dai_source-20001_720p.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTINF:-1 tvg-id="El Nueve" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/58/CH_LOGO/160/160/0/0/47205269072808.png" group-title="NACIONALES", EL NUEVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
@@ -153,7 +161,8 @@ http://38.236.184.170:8000/play/a079/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/21/CH_LOGO/160/160/0/0/25899985073189.png" group-title="DEPORTES" ch-number="15" type="channel",ESPN LA
 http://38.236.184.170:8000/play/a00c/index.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/84/CH_LOGO/160/160/0/0/32397574073429.png" group-title="DEPORTES" ch-number="1" type="channel",ESPN 2 AR
@@ -218,7 +227,8 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2671" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/262/CH_LOGO/160/160/0/0/2118831607492.png"" group-title="DEPORTES", TURBO
 http://38.236.184.170:8000/play/a064/index.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="336" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDIxX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1773913513035" group-title="DEPORTES", DSPORTS (ARG)
@@ -233,12 +243,14 @@ http://181.66.249.246:8000/play/a0km/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="DEPORTES", CLARO SPORTShttp://181.119.177.253:8000/play/a00t/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="DEPORTES", CLARO SPORTS
+http://181.119.177.253:8000/play/a00t/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="DEPORTES", CLARO SPORTS 2http://181.119.177.253:8000/play/a00u/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="DEPORTES", CLARO SPORTS 2
+http://181.119.177.253:8000/play/a00u/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -251,7 +263,8 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Sj05Yxg2/tennis-plus.png" group-title="DEPORTES" ch-number="2" type="channel",TENNIS PLUS
 https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="360" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTgyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1773904717033" group-title="DEPORTES PREMIUM", ESPN Premium ARG
@@ -362,12 +375,14 @@ https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",MEMORIAS TOONShttp://38.199.67.246:8000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",MEMORIAS TOONS
+http://38.199.67.246:8000/play/a01a/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",ETChttp://38.236.184.170:8000/play/a05q/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",ETC
+http://38.236.184.170:8000/play/a05q/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -528,7 +543,8 @@ http://38.236.184.170:8000/play/a03n/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", DPELICULAhttp://38.236.184.170:8000/play/a02n/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", DPELICULA
+http://38.236.184.170:8000/play/a02n/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -563,12 +579,14 @@ http://38.199.67.246:8000/play/a01f/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", REWINDhttp://38.199.67.246:8000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", REWIND
+http://38.199.67.246:8000/play/a01j/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FLASHBACKhttp://38.199.67.246:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FLASHBACK
+http://38.199.67.246:8000/play/a021/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -585,12 +603,14 @@ http://38.199.67.246:8000/play/a019/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINEMA PLATINOhttp://38.199.67.246:8000/play/a00p/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINEMA PLATINO
+http://38.199.67.246:8000/play/a00p/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINE MEXICANOhttp://38.199.67.246:8000/play/a00o/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINE MEXICANO
+http://38.199.67.246:8000/play/a00o/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -651,7 +671,8 @@ http://38.236.184.170:8000/play/a028/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="821" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/51/6519371_95895B596B5C8566.png" group-title="CINE PREMIUM", HBO 2
 http://200.108.187.214:8000/play/a0ct/index.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="822" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/08/55/8553112_DD5F4931A18250EE.png" group-title="CINE PREMIUM", HBO FAMILY
@@ -674,7 +695,8 @@ http://38.236.184.170:8000/play/a058/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="825" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/57/6576347_20E15FC6E23A0B4D.png" group-title="CINE PREMIUM", HBO MUNDI
 http://38.236.184.170:8000/play/a059/index.m3u8
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="827" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/57/6576554_D50CDAAE95539E82.png" group-title="CINE PREMIUM", HBO POP
@@ -719,7 +741,8 @@ http://38.199.67.246:8000/play/a01h/index.m3u8
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="MUSICA" ch-number="1" type="channel",BANDAMAXhttp://181.119.177.253:8000/play/a0dp/index.m3u8?hls
+#EXTINF:-1 tvg-logo="" group-title="MUSICA" ch-number="1" type="channel",BANDAMAX
+http://181.119.177.253:8000/play/a0dp/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -1174,7 +1197,8 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="NOTICIAS", BBC NEWShttp://181.119.177.253:8000/play/a01w/index.m3u8?hls
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="NOTICIAS", BBC NEWS
+http://181.119.177.253:8000/play/a01w/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -1191,7 +1215,8 @@ http://181.119.177.253:8000/play/a0dn/index.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="INTERNACIONAL" ch-number="5" type="channel", LAS ESTRELLAS INTERNACIONAL MEXICOhttp://181.119.177.253:8000/play/a0dq/index.m3u8?hls
+#EXTINF:-1 tvg-logo="" group-title="INTERNACIONAL" ch-number="5" type="channel", LAS ESTRELLAS INTERNACIONAL MEXICO
+http://181.119.177.253:8000/play/a0dq/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
