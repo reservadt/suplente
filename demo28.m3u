@@ -346,37 +346,37 @@ http://181.119.177.253:8000/play/a01e/index.m3u8?hls
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/501/CH_LOGO/160/160/0/0/5456596307880.png" group-title="INFANTILES",TOONCAST
-http://38.236.184.170:8000/play/a069/index.m3u8
+http://38.236.184.170:8000/play/a069/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2686" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/320/CH_LOGO/160/160/0/0/70239189071229.png" group-title="INFANTILES", NICKELODEON
-http://38.236.184.170:8000/play/a02w/index.m3u8
+http://38.236.184.170:8000/play/a02w/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2680" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/863/CH_LOGO/160/160/0/0/61362740071226.png" group-title="INFANTILES", NICK JR
-http://38.236.184.170:8000/play/a04y/index.m3u8
+http://38.236.184.170:8000/play/a04y/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2682" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/67/CH_LOGO/160/160/0/0/43430600073531.png" group-title="INFANTILES", DISCOVERY KIDS
-http://38.236.184.170:8000/play/a01n/index.m3u8
+http://38.236.184.170:8000/play/a01n/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/1815/CH_LOGO/160/160/0/0/2335855007695.png" group-title="INFANTILES" ch-number="3" type="channel",BABY TV
-http://38.236.184.170:8000/play/a05z/index.m3u8
+http://38.236.184.170:8000/play/a05z/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="" group-title="INFANTILES" ch-number="3" type="channel",PLIM PLIM TV
-http://38.236.184.170:8000/play/a04c/index.m3u8
+http://38.236.184.170:8000/play/a04c/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -387,26 +387,8 @@ http://191.97.49.82:8001/play/a00v/index.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="INFANTILES" ch-number="3" type="channel",MEMORIAS TOONS
-http://38.199.67.246:8000/play/a01a/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="INFANTILES" ch-number="3" type="channel",FMH KIDS
-http://38.199.67.246:8000/play/a01g/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/118/CH_LOGO/160/160/0/0/32013737078382.png?worldtv2 " group-title="ANIME" ch-number="3" type="channel",ADULT SWIN
-http://38.236.184.170:8000/play/a06e/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="ANIME", ANIMOTION
-http://38.199.67.246:8000/play/a01d/index.m3u8
+http://38.236.184.170:8000/play/a06e/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -417,146 +399,140 @@ https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",MEMORIAS TOONS
-http://38.199.67.246:8000/play/a01a/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="" group-title="ANIME" ch-number="1" type="channel",ETC
-http://38.236.184.170:8000/play/a05q/index.m3u8
+http://38.236.184.170:8000/play/a05q/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/55/CH_LOGO/160/160/0/0/77211152071862.png" group-title="CINE Y SERIES" ch-number="3" type="channel",AXN
-http://38.236.184.170:8000/play/a07c/index.m3u8
+http://38.236.184.170:8000/play/a07c/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/52/CH_LOGO/160/160/0/0/95118087071584.png" group-title="CINE Y SERIES" ch-number="4" type="channel",A&E
-http://38.236.184.170:8000/play/a01t/index.m3u8
+http://38.236.184.170:8000/play/a01t/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2726" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/53/CH_LOGO/160/160/0/0/29332619071250.png" group-title="CINE Y SERIES", AMC
-http://38.236.184.170:8000/play/a024/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-logo="https://i.ibb.co/zffV9FW/amc-espanol.png" group-title="CINE Y SERIES" ch-number="11" type="channel",AMC EN ESPAÑOL
-https://amc-amcespanol-1-us.lg.wurl.tv/playlist.m3u8
+http://38.236.184.170:8000/play/a024/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://amcla.s3.amazonaws.com/channel_logo/index/Z9YHbjFofV_logo-amc-series.webp" group-title="CINE Y SERIES" ch-number="5" type="channel",AMC SERIES
-http://38.236.184.170:8000/play/a03t/index.m3u8
+http://38.236.184.170:8000/play/a03t/index.m3u8?hls
+
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
+#EXTINF:-1 tvg-id="426" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMDMwX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1773903881345" group-title="CINE Y SERIES",VOLVER
+http://138.59.227.20:8000/play/a066/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2730" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/285/CH_LOGO/160/160/0/0/1820288007328.png" group-title="CINE Y SERIES", TCM
-http://38.236.184.170:8000/play/a042/index.m3u8
+http://38.236.184.170:8000/play/a042/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2709" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/46/CH_LOGO/160/160/0/0/53485573073445.png" group-title="CINE Y SERIES" ch-number="2" type="channel",CINECANAL
-http://38.236.184.170:8000/play/a014/index.m3u8
+http://38.236.184.170:8000/play/a014/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="Cinemax" tvg-logo="https://static.flow.com.ar/images/75/CH_LOGO/90/60/0/0/59037500171505.png" group-title="CINE Y SERIES", CINEMAX
-http://38.236.184.170:8000/play/a061/index.m3u8
+http://38.236.184.170:8000/play/a061/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2714" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/97/CH_LOGO/160/160/0/0/35224800072040.png" group-title="CINE Y SERIES", FX
-http://38.236.184.170:8000/play/a01e/index.m3u8
+http://38.236.184.170:8000/play/a01e/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/45/CH_LOGO/160/160/0/0/98227784074535.png?worldtv 2" group-title="CINE Y SERIES" ch-number="3" type="channel",SPACE
-http://38.236.184.170:8000/play/a01b/index.m3u8
+http://38.236.184.170:8000/play/a01b/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/42/CH_LOGO/160/160/0/0/6901418607879.png?worldtv 2" group-title="CINE Y SERIES" ch-number="4" type="channel",STAR CHANNEL
-http://38.236.184.170:8000/play/a01f/index.m3u8
+http://38.236.184.170:8000/play/a01f/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/113/CH_LOGO/160/160/0/0/86995730071579.png?worldtv 2" group-title="CINE Y SERIES" ch-number="7" type="channel",SONY
-http://38.236.184.170:8000/play/a017/index.m3u8
+http://38.236.184.170:8000/play/a017/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="" group-title="CINE Y SERIES" ch-number="7" type="channel",SONY MOVIES
-http://38.236.184.170:8000/play/a01o/index.m3u8
+http://38.236.184.170:8000/play/a01o/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/22/CH_LOGO/160/160/0/0/14633187073787.png?worldtv2" group-title="CINE Y SERIES" ch-number="4" type="channel",WARNER
-http://38.236.184.170:8000/play/a018/index.m3u8
+http://38.236.184.170:8000/play/a018/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/267/CH_LOGO/160/160/0/0/223329100777.png?worldtv2" group-title="CINE Y SERIES" ch-number="3" type="channel",STUDIO UNIVERSAL
-http://38.236.184.170:8000/play/a00e/index.m3u8
+http://38.236.184.170:8000/play/a00e/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2727" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/41/CH_LOGO/160/160/0/0/9929073907327.png" group-title="CINE Y SERIES", UNIVERSAL TV
-http://38.236.184.170:8000/play/a01w/index.m3u8
+http://38.236.184.170:8000/play/a01w/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2712" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/44/CH_LOGO/160/160/0/0/15119500074230.png" group-title="CINE Y SERIES" ch-number="1" type="channel",TNT
-http://38.236.184.170:8000/play/a013/index.m3u8
+http://38.236.184.170:8000/play/a013/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/86/TNT_Series.png" group-title="CINE Y SERIES", TNT SERIES
-http://38.236.184.170:8000/play/a025/index.m3u8
+http://38.236.184.170:8000/play/a025/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/488/CH_LOGO/160/160/0/0/81694330078327.png" group-title="CINE Y SERIES" ch-number="4" type="channel",USA
-http://38.236.184.170:8000/play/a03z/index.m3u8
+http://38.236.184.170:8000/play/a03z/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/63/CH_LOGO/160/160/0/0/76775190072352.png" group-title="CINE Y SERIES" ch-number="4" type="channel",DHE
-http://38.236.184.170:8000/play/a034/index.m3u8
+http://38.236.184.170:8000/play/a034/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://geo.edge.pontiscloud.com:9002/images/286/CH_LOGO/160/160/0/0/801518560763.png" group-title="CINE Y SERIES" ch-number="2" type="channel",FILM & ARTS
-http://38.236.184.170:8000/play/a03s/index.m3u8
+http://38.236.184.170:8000/play/a03s/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="2739" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/313/CH_LOGO/160/160/0/0/30883628072788.png" group-title="CINE Y SERIES", LIFETIME
-http://200.108.187.214:8000/play/a0ci/index.m3u8
+http://200.108.187.214:8000/play/a0ci/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -574,31 +550,25 @@ http://181.119.177.253:8000/play/a03i/index.m3u8?hls
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", GOLDEN EDGE
-http://38.236.184.170:8000/play/a040/index.m3u8
+http://38.236.184.170:8000/play/a040/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", GOLDEN
-http://38.236.184.170:8000/play/a03n/index.m3u8
+http://38.236.184.170:8000/play/a03n/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", DPELICULA
-http://38.236.184.170:8000/play/a02n/index.m3u8
+http://38.236.184.170:8000/play/a02n/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="https://mi-television.com/img/imagen-final-2_orig.png"  group-title="CINE Y SERIES", MI TV CLASICA
-https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FMH MOVIES
-http://38.199.67.246:8000/play/a01i/index.m3u8
+https://mitv.getstreamhosting.com:1936/live/live/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
@@ -609,146 +579,92 @@ http://191.97.49.82:8001/play/a00r/index.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FAR WEST
-http://38.199.67.246:8000/play/a020/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FMH FAMILY
-http://38.199.67.246:8000/play/a01f/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", REWIND
-http://38.199.67.246:8000/play/a01j/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", FLASHBACK
-http://38.199.67.246:8000/play/a021/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", MEMORIAS FILMS
-http://38.199.67.246:8000/play/a01b/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", MEMORIAS SERIES
-http://38.199.67.246:8000/play/a019/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINEMA PLATINO
-http://38.199.67.246:8000/play/a00p/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CINE MEXICANO
-http://38.199.67.246:8000/play/a00o/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", PANICO TV
-http://38.199.67.246:8000/play/a00q/index.m3u8
-
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="CINE Y SERIES", CLOVER
-http://38.236.184.170:8000/play/a03b/index.m3u8
+http://38.236.184.170:8000/play/a03b/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://cdn01.cimediacloud.com/cifiles/394108df03034cc18cac1005bce6d321/renditions/thumbnail.jpg?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiKjovL2NkbjAxLmNpbWVkaWFjbG91ZC5jb20vY2lmaWxlcy8zOTQxMDhkZjAzMDM0Y2MxOGNhYzEwMDViY2U2ZDMyMS9yZW5kaXRpb25zL3RodW1ibmFpbC5qcGciLCJDb25kaXRpb24iOnsiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjAuMC4wLjAvMCJ9LCJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MjE0NTgzMDQwMH19fV19&Signature=P2jK44Uvj-7gBwtqOR1Wo71bWL-YGjuh6VPaJ4y61VoF4GTKSDyA79~346Ag-ijc59Z98eZr~zDSPypeMTjLGLu3cp~lfxP92PCVACM0SuMMW~EoXz8E6LQUhsVsp~MYs17c1e05DtKnjr90Godz5daQPjGYfhVDjF7iFvRkOlY_&Key-Pair-Id=APKAJNUSFH4IKQRZ44WA" group-title="CINE Y SERIES", CINE SONY
-https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8
+https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/26NfJ14K/sony-one-exitos.png" group-title="CINE Y SERIES" ch-number="4" type="channel",SONY ONE ÉXITOS
-https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8
+https://240d7025e5434cb687148fff33611a9c.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-832-ES-SONYONEXITOS-LG_ES/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="" group-title="CINE Y SERIES" ch-number="4" type="channel",SONY ONE HITS
-https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8
+https://375132e20edd4ed0bbddadeefa5b652d.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-829-ES-SONYONEHITSACCIN-LG_ES/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/MZRnvBPv/sony-one-series-comedia.png" group-title="CINE Y SERIES" ch-number="7" type="channel",SONY ONE SERIES COMEDIA
-https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8
+https://bb5d0cf0f2fa4dbea91b1eebfdd144b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-831-ES-SONYONESERIESCOMEDIA-LG_ES/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/q7nP8p9X/sony-one-hits-comedia.png" group-title="CINE Y SERIES" ch-number="8" type="channel",SONY ONE HITS COMEDIA
-https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8
+https://7bb2f486b8cd470296181dff19a115d0.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-830-ES-SONYONEHITSCOMEDIA-LG_ES/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g095cfnw/sony-one-blacklist.png" group-title="CINE Y SERIES" ch-number="9" type="channel",SONY ONE BLACKLIST
-https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8
+https://db57ce9cb585443b89cc08f6e6d00a61.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-834-ES-SONYONETHEBLACKLIST-LG_ES/playlist.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="820" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/51/6519370_43816C0D37A55C34.png" group-title="CINE PREMIUM", HBO
-http://38.236.184.170:8000/play/a028/index.m3u8
+http://38.236.184.170:8000/play/a028/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="821" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/51/6519371_95895B596B5C8566.png" group-title="CINE PREMIUM", HBO 2
-http://200.108.187.214:8000/play/a0ct/index.m3u8
+http://200.108.187.214:8000/play/a0ct/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="822" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/08/55/8553112_DD5F4931A18250EE.png" group-title="CINE PREMIUM", HBO FAMILY
-http://38.236.184.170:8000/play/a06l/index.m3u8
+http://38.236.184.170:8000/play/a06l/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="823" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/51/6519375_F1446BBBF228D258.png" group-title="CINE PREMIUM", HBO PLUS
-http://38.236.184.170:8000/play/a044/index.m3u8
+http://38.236.184.170:8000/play/a044/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="824" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/51/6519376_8703C1B7518B626C.png" group-title="CINE PREMIUM", HBO SIGNATURE
-http://38.236.184.170:8000/play/a058/index.m3u8
+http://38.236.184.170:8000/play/a058/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="825" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/57/6576347_20E15FC6E23A0B4D.png" group-title="CINE PREMIUM", HBO MUNDI
-http://38.236.184.170:8000/play/a059/index.m3u8
+http://38.236.184.170:8000/play/a059/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="827" tvg-logo="http://media.cdn.telefonica.com/storagearea0/IMAGES/00/06/57/6576554_D50CDAAE95539E82.png" group-title="CINE PREMIUM", HBO POP
-http://38.236.184.170:8000/play/a02v/index.m3u8
+http://38.236.184.170:8000/play/a02v/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
 #EXTINF:-1 tvg-id="827" tvg-logo="" group-title="CINE PREMIUM", HBO XTREME
-http://38.236.184.170:8000/play/a036/index.m3u8
+http://38.236.184.170:8000/play/a036/index.m3u8?hls
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
