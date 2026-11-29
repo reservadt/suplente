@@ -105,8 +105,8 @@ http://200.115.120.1:8000/play/ca016/index.m3u8?hls
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #EXTINF:-1 tvg-id="" tvg-logo="https://static.flow.com.ar/images/75/CH_LOGO/90/60/0/0/59037504071341.png" group-title="NACIONALES", EL TRECE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1 VLC/3.0.20
-http://138.59.227.20:8000/play/a07b/index.m3u8?hls
+#EXTVLCOPT:http-referrer=https://vodgc.net
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
